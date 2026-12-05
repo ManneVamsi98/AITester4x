@@ -47,5 +47,8 @@ Thumbs.db
 config.json
 Chapter_02_Prompt_Eng/RICE_POT_SeleniumAdvanceFramework/src/test/resources/config.properties
 
+# Chapter 16 generated QA artifacts
+Chapter_16_AI_Agent_Crew_AI/outputs/
+
 # Command Code local state
 .commandcode
