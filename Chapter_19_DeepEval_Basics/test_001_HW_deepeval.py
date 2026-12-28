@@ -1,6 +1,9 @@
 from deepeval.test_case import LLMTestCase
 from deepeval import assert_test
 from deepeval.metrics import AnswerRelevancyMetric
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def test_hello_world():
